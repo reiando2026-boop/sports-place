@@ -49,6 +49,8 @@ select, input[type="date"] { font: inherit; font-size: 1rem; padding: 8px; borde
 .status-full { background: #e3e6e5; color: #4d5652; }
 .badge { font-size: .72rem; border-radius: 6px; padding: 1px 8px; white-space: nowrap; }
 .badge-warn { background: #fff4d6; border: 1px solid #e6c56a; color: #5c3d00; }
+.badge-real { background: #0f6b4f; color: #fff; }
+.notice-real { background: #e3f3ec; border-color: #7fbfa5; }
 .badge-consult { background: #fde8dc; border: 1px solid #e9a580; color: #7c300a; }
 .space { font-size: .9rem; }
 .sports, .reason, .note { font-size: .82rem; color: var(--muted); }

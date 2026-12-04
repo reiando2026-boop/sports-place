@@ -25,6 +25,9 @@ def times_for(space, day):
 
 def main():
     facilities = json.loads((DATA / "facilities.json").read_text(encoding="utf-8"))["items"]
+    real_path = DATA / "availability-real.json"
+    real = json.loads(real_path.read_text(encoding="utf-8"))["facilities"] if real_path.exists() else {}
+    facilities = [f for f in facilities if f["id"] not in real]  # 実データがある施設は作らない
     today = date.today()
     slots = []
     for offset in range(DAYS):

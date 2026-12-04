@@ -7,8 +7,18 @@
 
   const state = {
     dateMode: "week", date: L.toKey(new Date()), from: "", to: "", weekdayOnly: false,
-    ward: "", sport: "", statuses: ["available", "lottery"],
+    ward: "", sport: "", statuses: ["available", "lottery"], realOnly: false,
   };
+  const realInfo = (facilityId) => db.realAvailability.facilities[facilityId];
+  // 実データがある施設は、サンプルの枠を使わない
+  const allSlots = () => [
+    ...db.realAvailability.slots,
+    ...db.availability.slots.filter((s) => !realInfo(s.facilityId)),
+  ];
+  const realNotice = () => Object.entries(db.realAvailability.facilities).map(([id, info]) => {
+    const name = db.facilities.items.find((f) => f.id === id)?.name || id;
+    return `<p class="notice notice-real"><strong>${esc(name)}</strong>は、${fmtUpdated(info.fetchedAt)}に予約システムから読み取った実データです（${fmtDate(info.from)}〜${fmtDate(info.to)}分）。自動更新はしていないため、今の状況は変わっている可能性があります。</p>`;
+  }).join("");
   const guideState = { ward: "" };
   const privateState = { ward: "", sport: "" };
 
@@ -77,8 +87,9 @@
     app.innerHTML = `
       ${back("#/", "最初の画面へ")}
       <h1>空き検索</h1>
-      ${db.availability.isSample ? '<p class="notice">表示中の空き状況は<strong>サンプルデータ</strong>です。実際の空きではありません。</p>' : ""}
-      <p class="updated">空き状況の最終更新：${fmtUpdated(db.availability.updatedAt)}</p>
+      ${realNotice()}
+      ${db.availability.isSample ? '<p class="notice">「サンプル」と表示した施設の空き状況は<strong>サンプルデータ</strong>で、実際の空きではありません。</p>' : ""}
+      <p class="updated">実データ以外の空き状況の最終更新：${fmtUpdated(db.availability.updatedAt)}</p>
       <form id="filters" class="filters">
         <fieldset>
           <legend>日付</legend>
@@ -105,6 +116,7 @@
           <legend>空き状況</legend>
           ${Object.entries(L.STATUS).map(([k, s]) => `<label class="inline"><input type="checkbox" name="status" value="${k}"> ${s.label}</label>`).join("")}
         </fieldset>
+        <label class="inline"><input type="checkbox" name="realOnly"> 実データの施設だけ表示</label>
       </form>
       <div id="results" aria-live="polite"></div>`;
 
@@ -115,6 +127,7 @@
       form.from.value = state.from;
       form.to.value = state.to;
       form.weekdayOnly.checked = state.weekdayOnly;
+      form.realOnly.checked = state.realOnly;
       form.querySelectorAll('[name="status"]').forEach((c) => (c.checked = state.statuses.includes(c.value)));
     };
     sync();
@@ -123,7 +136,7 @@
       if (e.target.name === "date") form.dateMode.value = "date";
       Object.assign(state, {
         dateMode: form.dateMode.value, date: form.date.value, from: form.from.value, to: form.to.value,
-        weekdayOnly: form.weekdayOnly.checked, ward: form.ward.value, sport: form.sport.value,
+        weekdayOnly: form.weekdayOnly.checked, ward: form.ward.value, sport: form.sport.value, realOnly: form.realOnly.checked,
         statuses: [...form.querySelectorAll('[name="status"]:checked')].map((c) => c.value),
       });
       renderResults();
@@ -167,7 +180,9 @@
           <span class="status status-${r.slot.status}">${L.STATUS[r.slot.status].label}</span>
           <span class="time">${esc(r.slot.start)}〜${esc(r.slot.end)}</span>
           <span class="ward">${esc(f.ward)}</span>
+          ${realInfo(f.id) ? '<span class="badge badge-real">実データ</span>' : db.availability.isSample ? '<span class="badge badge-warn">サンプル</span>' : ""}
         </div>
+        ${realInfo(f.id) ? `<p class="updated">空き状況：${fmtUpdated(realInfo(f.id).fetchedAt)}時点。出典：${link(realInfo(f.id).sourceUrl, realInfo(f.id).sourceName)}（画面の内容を読み取り、編集して掲載）</p>` : ""}
         <h3>${esc(f.name)}</h3>
         <p class="space">${esc(r.space.name)} ${unverified(f.verified)}</p>
         <p class="sports">利用種目：${r.space.sports.length ? esc(r.space.sports.join("、")) : "未確認"}</p>
@@ -192,7 +207,8 @@
   function renderResults() {
     const box = document.getElementById("results");
     const today = L.toKey(new Date());
-    if (!db.availability.slots.some((s) => s.date >= today)) {
+    const slots = allSlots().filter((s) => !state.realOnly || realInfo(s.facilityId));
+    if (!allSlots().some((s) => s.date >= today)) {
       box.innerHTML = '<p class="notice">空き状況のデータが古くなっています。データを更新してください。</p>';
       return;
     }
@@ -204,7 +220,7 @@
       box.innerHTML = '<p class="notice">日付を選んでください。</p>';
       return;
     }
-    const r = L.search(db.facilities.items, db.availability.slots, { ...state, today });
+    const r = L.search(db.facilities.items, slots, { ...state, today });
     let html = `<p class="count">${r.official.length}件見つかりました</p>`;
     html += r.official.length
       ? grouped(r.official)

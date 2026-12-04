@@ -11,6 +11,8 @@ window.APP_CONFIG = {
   data: {
     facilities: "data/facilities.json",
     availability: "data/availability.json",
+    // 予約システムから読み取った実際の空き状況。ここにある施設はサンプルより優先します。
+    realAvailability: "data/availability-real.json",
     guides: "data/guides.json",
     private: "data/private.json",
   },

@@ -65,6 +65,15 @@
 python3 scripts/make_sample_availability.py
 ```
 
+### 実データ（外濠公園総合グラウンド）
+
+`data/availability-real.json` は、2026年12月4日に[予約システム](https://yoyaku-sotobori.jp/)の画面を読み取った控えです（12月4日〜28日分）。自動更新はしません。
+
+- 日別の画面で確認したのは「一部空き」の日だけです。カレンダーが「空き無し」の日は、全時間帯を「満」にしています。
+- 更新するときは、`facilities` の `fetchedAt`（取得日時）、`from`、`to` と `slots` を書き換えます。
+- ここに書いた施設は、サンプルの代わりにこのデータを表示します。
+- 千代田区の[ホームページ利用規約](https://www.city.chiyoda.lg.jp/koho/kuse/homepage/riyokiyaku/index.html)は出典の記載などを条件に二次利用を認めています。予約システムにも適用されるかは未確認なので、継続して掲載する場合は区に確認してください。
+
 ### 巡回結果を入れる
 
 `data/availability.json` を次の形で上書きします。`isSample` を `false` にすると「サンプルデータ」の表示が消えます。
