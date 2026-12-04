@@ -1,0 +1,81 @@
+{
+  "updatedAt": "2026-12-04T12:00:00+09:00",
+  "items": [
+    {
+      "id": "jexer-oi",
+      "name": "ジェクサー・フットサルクラブ アトレ大井町店",
+      "ward": "品川区",
+      "address": "品川区大井1-2-1 アトレ大井町屋上",
+      "sports": [
+        "フットサル"
+      ],
+      "priceGuide": "1時間：ビジター平日10〜18時 18,700円、平日夜と土日祝 24,200円（登録チームは13,200円〜）",
+      "reservationUrl": "https://yoyaku.labola.jp/r/shop/3134/",
+      "note": "予約ページではチーム登録（メンバーID）が必要と案内されています。未登録で予約できるかは事前に確認してください。区の施設登録は不要です。",
+      "sourceUrls": [
+        "https://www.jexer.jp/futsal/oi/",
+        "https://www.jexer.jp/futsal/oi/program.html"
+      ],
+      "verified": false,
+      "updatedAt": "2026-12-04T12:00:00+09:00"
+    },
+    {
+      "id": "spodori",
+      "name": "スポドリ！レンタルフィールド（東京ドームシティ）",
+      "ward": "文京区",
+      "address": "文京区後楽1-3-61 黄色いビル3F",
+      "sports": [
+        "野球",
+        "フットサル"
+      ],
+      "priceGuide": "1時間：平日9,000円、土日祝14,000円",
+      "reservationUrl": "https://www.tokyo-dome.co.jp/spo-dori/rental/",
+      "note": "練習向きの施設です。予約はフロントか電話（03-3812-4415）。ほかの種目は相談してください。",
+      "sourceUrls": [
+        "https://www.tokyo-dome.co.jp/spo-dori/rental/"
+      ],
+      "verified": false,
+      "updatedAt": "2026-12-04T12:00:00+09:00"
+    },
+    {
+      "id": "seibu-pickleball",
+      "name": "SEIBU FAST SPORTS FIELD 品川（ピックルボール）",
+      "ward": "港区",
+      "address": "港区高輪4-10-30 品川プリンスホテル メインタワー10F",
+      "sports": [
+        "ピックルボール"
+      ],
+      "priceGuide": "50分：平日9〜18時 8,000円、平日夜と土日祝 11,000円（最大8名）",
+      "reservationUrl": "https://www.seibu-fast-sports.com/",
+      "note": "料金は公式の韓国語ページで確認した金額です。予約前に確認してください。",
+      "sourceUrls": [
+        "https://www.seibu-fast-sports.com/pickleball/",
+        "https://www.princehotels.com/shinagawa/ko/facilities/seibu-fast-sports-field-%ec%8b%9c%eb%82%98%ea%b0%80%ec%99%80-%ed%94%bc%ed%81%b4%eb%b3%bc%eb%a9%94%ec%9d%b8%ed%83%80%ec%9b%8c-10%ec%b8%b5/"
+      ],
+      "verified": false,
+      "updatedAt": "2026-12-04T12:00:00+09:00"
+    },
+    {
+      "id": "yaesu-share",
+      "name": "八重洲スクールシェア",
+      "ward": "中央区",
+      "address": "中央区八重洲2-2-1 東京ミッドタウン八重洲内",
+      "sports": [
+        "フットサル",
+        "テニス",
+        "ドッジボール",
+        "バスケットボール",
+        "バレーボール",
+        "バドミントン"
+      ],
+      "priceGuide": "1時間（一般）：屋上は平日22,000円、体育館全面は平日15,400円",
+      "reservationUrl": "https://yoyaku.labola.jp/r/shop/3342/",
+      "note": "区立小学校の施設をエリアマネジメント団体が一般向けに貸し出しています。体育館では蹴る種目はできません。利用条件は予約ページで確認してください。",
+      "sourceUrls": [
+        "https://www.city.chuo.lg.jp/a0001/bunkakankou/sports/yaesukuannai.html"
+      ],
+      "verified": false,
+      "updatedAt": "2026-12-04T12:00:00+09:00"
+    }
+  ]
+}

@@ -1,0 +1,1425 @@
+{
+  "updatedAt": "2026-12-04T12:00:00+09:00",
+  "items": [
+    {
+      "id": "minato-sports-center",
+      "name": "港区スポーツセンター",
+      "ward": "港区",
+      "category": "公共施設",
+      "address": "港区芝浦1-16-1 みなとパーク芝浦",
+      "lat": 35.646408,
+      "lng": 139.751501,
+      "guideId": "minato-sports",
+      "reservationUrl": "https://web101.rsv.ws-scs.jp/web/",
+      "note": "「半面A・B」の区分名は公式ページで確認できていません。",
+      "spaces": [
+        {
+          "id": "arena-half-a",
+          "name": "アリーナ半面A",
+          "sports": [
+            "バスケットボール",
+            "バレーボール",
+            "バドミントン",
+            "バトントワリング",
+            "体操",
+            "ダンス"
+          ],
+          "multiPurpose": false,
+          "consultation": {
+            "possible": true,
+            "contact": {
+              "department": "港区スポーツセンター（実施できる種目以外は、登録前に問い合わせ）",
+              "phone": "03-3452-4151",
+              "url": "https://minatoku-sports.com/group/"
+            },
+            "memo": "港区では2026年3月のピックルボールの要望に、区が調査とルール検討が必要でアリーナ開放には時間がかかると回答しています（まだ実現した事例ではありません）。 https://www.city.minato.tokyo.jp/kouchou/kuse/kocho/ikenshokai49/3701.html",
+            "cases": [
+              {
+                "otherPlace": true,
+                "place": "江東区のテニスコート",
+                "summary": "個人が理由を添えて区に問い合わせ、当初は不可だったピックルボールが利用可能という回答に変わったと本人が書いています（2025年、個人ブログ1件のみ）。",
+                "sourceUrl": "https://gabboya.webnode.jp/l/%E6%B1%9F%E6%9D%B1%E5%8C%BA%E3%81%AF%E3%83%94%E3%83%83%E3%82%AF%E3%83%AB%E3%83%9C%E3%83%BC%E3%83%ABok/"
+              }
+            ]
+          },
+          "sampleTimes": {
+            "weekday": [
+              [
+                "09:00",
+                "11:00"
+              ],
+              [
+                "11:15",
+                "13:15"
+              ],
+              [
+                "13:30",
+                "15:30"
+              ],
+              [
+                "15:45",
+                "17:45"
+              ],
+              [
+                "18:00",
+                "20:00"
+              ],
+              [
+                "20:00",
+                "22:00"
+              ]
+            ],
+            "weekend": [
+              [
+                "09:00",
+                "11:00"
+              ],
+              [
+                "11:15",
+                "13:15"
+              ],
+              [
+                "13:30",
+                "15:30"
+              ],
+              [
+                "15:45",
+                "17:45"
+              ],
+              [
+                "18:00",
+                "20:00"
+              ],
+              [
+                "20:00",
+                "22:00"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "arena-half-b",
+          "name": "アリーナ半面B",
+          "sports": [
+            "バスケットボール",
+            "バレーボール",
+            "バドミントン",
+            "バトントワリング",
+            "体操",
+            "ダンス"
+          ],
+          "multiPurpose": false,
+          "consultation": {
+            "possible": true,
+            "contact": {
+              "department": "港区スポーツセンター（実施できる種目以外は、登録前に問い合わせ）",
+              "phone": "03-3452-4151",
+              "url": "https://minatoku-sports.com/group/"
+            },
+            "memo": "港区では2026年3月のピックルボールの要望に、区が調査とルール検討が必要でアリーナ開放には時間がかかると回答しています（まだ実現した事例ではありません）。 https://www.city.minato.tokyo.jp/kouchou/kuse/kocho/ikenshokai49/3701.html",
+            "cases": [
+              {
+                "otherPlace": true,
+                "place": "江東区のテニスコート",
+                "summary": "個人が理由を添えて区に問い合わせ、当初は不可だったピックルボールが利用可能という回答に変わったと本人が書いています（2025年、個人ブログ1件のみ）。",
+                "sourceUrl": "https://gabboya.webnode.jp/l/%E6%B1%9F%E6%9D%B1%E5%8C%BA%E3%81%AF%E3%83%94%E3%83%83%E3%82%AF%E3%83%AB%E3%83%9C%E3%83%BC%E3%83%ABok/"
+              }
+            ]
+          },
+          "sampleTimes": {
+            "weekday": [
+              [
+                "09:00",
+                "11:00"
+              ],
+              [
+                "11:15",
+                "13:15"
+              ],
+              [
+                "13:30",
+                "15:30"
+              ],
+              [
+                "15:45",
+                "17:45"
+              ],
+              [
+                "18:00",
+                "20:00"
+              ],
+              [
+                "20:00",
+                "22:00"
+              ]
+            ],
+            "weekend": [
+              [
+                "09:00",
+                "11:00"
+              ],
+              [
+                "11:15",
+                "13:15"
+              ],
+              [
+                "13:30",
+                "15:30"
+              ],
+              [
+                "15:45",
+                "17:45"
+              ],
+              [
+                "18:00",
+                "20:00"
+              ],
+              [
+                "20:00",
+                "22:00"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "sub-arena",
+          "name": "サブアリーナ全面",
+          "sports": [
+            "バスケットボール",
+            "バレーボール",
+            "バドミントン",
+            "パドルテニス",
+            "フットサル",
+            "バトントワリング",
+            "体操",
+            "吹き矢",
+            "ダンス"
+          ],
+          "multiPurpose": false,
+          "consultation": {
+            "possible": true,
+            "contact": {
+              "department": "港区スポーツセンター（実施できる種目以外は、登録前に問い合わせ）",
+              "phone": "03-3452-4151",
+              "url": "https://minatoku-sports.com/group/"
+            },
+            "memo": "港区では2026年3月のピックルボールの要望に、区が調査とルール検討が必要でアリーナ開放には時間がかかると回答しています（まだ実現した事例ではありません）。 https://www.city.minato.tokyo.jp/kouchou/kuse/kocho/ikenshokai49/3701.html",
+            "cases": [
+              {
+                "otherPlace": true,
+                "place": "江東区のテニスコート",
+                "summary": "個人が理由を添えて区に問い合わせ、当初は不可だったピックルボールが利用可能という回答に変わったと本人が書いています（2025年、個人ブログ1件のみ）。",
+                "sourceUrl": "https://gabboya.webnode.jp/l/%E6%B1%9F%E6%9D%B1%E5%8C%BA%E3%81%AF%E3%83%94%E3%83%83%E3%82%AF%E3%83%AB%E3%83%9C%E3%83%BC%E3%83%ABok/"
+              }
+            ]
+          },
+          "sampleTimes": {
+            "weekday": [
+              [
+                "09:00",
+                "11:00"
+              ],
+              [
+                "11:15",
+                "13:15"
+              ],
+              [
+                "13:30",
+                "15:30"
+              ],
+              [
+                "15:45",
+                "17:45"
+              ],
+              [
+                "18:00",
+                "20:00"
+              ],
+              [
+                "20:00",
+                "22:00"
+              ]
+            ],
+            "weekend": [
+              [
+                "09:00",
+                "11:00"
+              ],
+              [
+                "11:15",
+                "13:15"
+              ],
+              [
+                "13:30",
+                "15:30"
+              ],
+              [
+                "15:45",
+                "17:45"
+              ],
+              [
+                "18:00",
+                "20:00"
+              ],
+              [
+                "20:00",
+                "22:00"
+              ]
+            ]
+          }
+        }
+      ],
+      "verified": false,
+      "updatedAt": "2026-12-04T12:00:00+09:00"
+    },
+    {
+      "id": "sotobori-ground",
+      "name": "外濠公園総合グラウンド",
+      "ward": "千代田区",
+      "category": "公共施設",
+      "address": "千代田区五番町先",
+      "lat": 35.68886,
+      "lng": 139.730872,
+      "guideId": "sotobori",
+      "reservationUrl": "https://yoyaku-sotobori.jp/",
+      "note": "大人は個人登録（千代田区・新宿区の在住・在勤・在学）で予約します。団体登録は両区の野球連盟に加盟する少年野球チームのみです。",
+      "spaces": [
+        {
+          "id": "ground",
+          "name": "競技場",
+          "sports": [
+            "軟式野球",
+            "少年野球",
+            "ソフトボール",
+            "サッカー",
+            "フットサル",
+            "運動会"
+          ],
+          "multiPurpose": false,
+          "consultation": {
+            "possible": false
+          },
+          "sampleTimes": {
+            "weekday": [
+              [
+                "08:00",
+                "10:00"
+              ],
+              [
+                "10:00",
+                "12:00"
+              ],
+              [
+                "12:00",
+                "14:00"
+              ],
+              [
+                "14:00",
+                "16:00"
+              ],
+              [
+                "16:00",
+                "18:00"
+              ],
+              [
+                "18:00",
+                "21:00"
+              ]
+            ],
+            "weekend": [
+              [
+                "08:00",
+                "10:00"
+              ],
+              [
+                "10:00",
+                "12:00"
+              ],
+              [
+                "12:00",
+                "14:00"
+              ],
+              [
+                "14:00",
+                "16:00"
+              ],
+              [
+                "16:00",
+                "18:00"
+              ],
+              [
+                "18:00",
+                "21:00"
+              ]
+            ]
+          }
+        }
+      ],
+      "verified": false,
+      "updatedAt": "2026-12-04T12:00:00+09:00"
+    },
+    {
+      "id": "minato-mita-jhs",
+      "name": "港区立三田中学校 学校開放",
+      "ward": "港区",
+      "category": "学校開放",
+      "address": "港区三田4-13-13",
+      "lat": 35.645357,
+      "lng": 139.740831,
+      "guideId": "minato-school",
+      "reservationUrl": "https://web101.rsv.ws-scs.jp/web/",
+      "note": "学校ごとの利用種目は確認できていません。担当の係に確認してください。",
+      "spaces": [
+        {
+          "id": "gym",
+          "name": "体育館",
+          "sports": [],
+          "multiPurpose": false,
+          "consultation": {
+            "possible": true,
+            "contact": {
+              "department": "港区教育委員会 生涯学習スポーツ振興課 スポーツ振興係（学校へ直接は問い合わせない）",
+              "phone": "03-3578-2747",
+              "url": "https://www.city.minato.tokyo.jp/sports/ippankaihou.html"
+            },
+            "memo": "種目の相談専用の窓口は確認できていません。使用ルールでは、本来の目的と異なる使用や活動は禁止されています。",
+            "cases": []
+          },
+          "sampleTimes": {
+            "weekday": [
+              [
+                "19:00",
+                "21:00"
+              ]
+            ],
+            "weekend": [
+              [
+                "09:00",
+                "12:00"
+              ],
+              [
+                "12:00",
+                "15:00"
+              ],
+              [
+                "15:00",
+                "18:00"
+              ],
+              [
+                "18:00",
+                "21:00"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "yard",
+          "name": "校庭",
+          "sports": [],
+          "multiPurpose": false,
+          "consultation": {
+            "possible": true,
+            "contact": {
+              "department": "港区教育委員会 生涯学習スポーツ振興課 スポーツ振興係（学校へ直接は問い合わせない）",
+              "phone": "03-3578-2747",
+              "url": "https://www.city.minato.tokyo.jp/sports/ippankaihou.html"
+            },
+            "memo": "種目の相談専用の窓口は確認できていません。使用ルールでは、本来の目的と異なる使用や活動は禁止されています。",
+            "cases": []
+          },
+          "sampleTimes": {
+            "weekday": [
+              [
+                "19:00",
+                "21:00"
+              ]
+            ],
+            "weekend": [
+              [
+                "09:00",
+                "12:00"
+              ],
+              [
+                "12:00",
+                "15:00"
+              ],
+              [
+                "15:00",
+                "18:00"
+              ],
+              [
+                "18:00",
+                "21:00"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "small-gym",
+          "name": "小体育館",
+          "sports": [],
+          "multiPurpose": false,
+          "consultation": {
+            "possible": true,
+            "contact": {
+              "department": "港区教育委員会 生涯学習スポーツ振興課 スポーツ振興係（学校へ直接は問い合わせない）",
+              "phone": "03-3578-2747",
+              "url": "https://www.city.minato.tokyo.jp/sports/ippankaihou.html"
+            },
+            "memo": "種目の相談専用の窓口は確認できていません。使用ルールでは、本来の目的と異なる使用や活動は禁止されています。",
+            "cases": []
+          },
+          "sampleTimes": {
+            "weekday": [
+              [
+                "19:00",
+                "21:00"
+              ]
+            ],
+            "weekend": [
+              [
+                "09:00",
+                "12:00"
+              ],
+              [
+                "12:00",
+                "15:00"
+              ],
+              [
+                "15:00",
+                "18:00"
+              ],
+              [
+                "18:00",
+                "21:00"
+              ]
+            ]
+          }
+        }
+      ],
+      "verified": false,
+      "updatedAt": "2026-12-04T12:00:00+09:00"
+    },
+    {
+      "id": "minato-takamatsu-jhs",
+      "name": "港区立高松中学校 学校開放",
+      "ward": "港区",
+      "category": "学校開放",
+      "address": "港区高輪1-16-25",
+      "lat": 35.640627,
+      "lng": 139.734131,
+      "guideId": "minato-school",
+      "reservationUrl": "https://web101.rsv.ws-scs.jp/web/",
+      "note": "学校ごとの利用種目は確認できていません。担当の係に確認してください。",
+      "spaces": [
+        {
+          "id": "gym",
+          "name": "体育館",
+          "sports": [],
+          "multiPurpose": false,
+          "consultation": {
+            "possible": true,
+            "contact": {
+              "department": "港区教育委員会 生涯学習スポーツ振興課 スポーツ振興係（学校へ直接は問い合わせない）",
+              "phone": "03-3578-2747",
+              "url": "https://www.city.minato.tokyo.jp/sports/ippankaihou.html"
+            },
+            "memo": "種目の相談専用の窓口は確認できていません。使用ルールでは、本来の目的と異なる使用や活動は禁止されています。",
+            "cases": []
+          },
+          "sampleTimes": {
+            "weekday": [
+              [
+                "19:00",
+                "21:00"
+              ]
+            ],
+            "weekend": [
+              [
+                "09:00",
+                "12:00"
+              ],
+              [
+                "12:00",
+                "15:00"
+              ],
+              [
+                "15:00",
+                "18:00"
+              ],
+              [
+                "18:00",
+                "21:00"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "yard",
+          "name": "校庭",
+          "sports": [],
+          "multiPurpose": false,
+          "consultation": {
+            "possible": true,
+            "contact": {
+              "department": "港区教育委員会 生涯学習スポーツ振興課 スポーツ振興係（学校へ直接は問い合わせない）",
+              "phone": "03-3578-2747",
+              "url": "https://www.city.minato.tokyo.jp/sports/ippankaihou.html"
+            },
+            "memo": "種目の相談専用の窓口は確認できていません。使用ルールでは、本来の目的と異なる使用や活動は禁止されています。",
+            "cases": []
+          },
+          "sampleTimes": {
+            "weekday": [
+              [
+                "19:00",
+                "21:00"
+              ]
+            ],
+            "weekend": [
+              [
+                "09:00",
+                "12:00"
+              ],
+              [
+                "12:00",
+                "15:00"
+              ],
+              [
+                "15:00",
+                "18:00"
+              ],
+              [
+                "18:00",
+                "21:00"
+              ]
+            ]
+          }
+        }
+      ],
+      "verified": false,
+      "updatedAt": "2026-12-04T12:00:00+09:00"
+    },
+    {
+      "id": "minato-onarimon-jhs",
+      "name": "港区立御成門中学校 学校開放",
+      "ward": "港区",
+      "category": "学校開放",
+      "address": "港区西新橋3-25-30",
+      "lat": 35.661742,
+      "lng": 139.750385,
+      "guideId": "minato-school",
+      "reservationUrl": "https://web101.rsv.ws-scs.jp/web/",
+      "note": "学校ごとの利用種目は確認できていません。担当の係に確認してください。",
+      "spaces": [
+        {
+          "id": "gym",
+          "name": "体育館",
+          "sports": [],
+          "multiPurpose": false,
+          "consultation": {
+            "possible": true,
+            "contact": {
+              "department": "港区教育委員会 生涯学習スポーツ振興課 スポーツ振興係（学校へ直接は問い合わせない）",
+              "phone": "03-3578-2747",
+              "url": "https://www.city.minato.tokyo.jp/sports/ippankaihou.html"
+            },
+            "memo": "種目の相談専用の窓口は確認できていません。使用ルールでは、本来の目的と異なる使用や活動は禁止されています。",
+            "cases": []
+          },
+          "sampleTimes": {
+            "weekday": [
+              [
+                "19:00",
+                "21:00"
+              ]
+            ],
+            "weekend": [
+              [
+                "09:00",
+                "12:00"
+              ],
+              [
+                "12:00",
+                "15:00"
+              ],
+              [
+                "15:00",
+                "18:00"
+              ],
+              [
+                "18:00",
+                "21:00"
+              ]
+            ]
+          }
+        }
+      ],
+      "verified": false,
+      "updatedAt": "2026-12-04T12:00:00+09:00"
+    },
+    {
+      "id": "bunkyo-rekisen-es",
+      "name": "文京区立礫川小学校 学校開放",
+      "ward": "文京区",
+      "category": "学校開放",
+      "address": "文京区小石川2-13-2",
+      "lat": null,
+      "lng": null,
+      "guideId": "bunkyo-school",
+      "reservationUrl": "https://www.shisetsu.city.bunkyo.lg.jp/",
+      "note": "夜間通用口から出入りします。上履き持参、学校の用具は借りられません。",
+      "spaces": [
+        {
+          "id": "yard",
+          "name": "校庭",
+          "sports": [
+            "テニス"
+          ],
+          "multiPurpose": false,
+          "consultation": {
+            "possible": true,
+            "contact": {
+              "department": "文京区教育委員会 学校施設開放の担当課（利用できる種目と備品は学校ごとに事前確認）",
+              "phone": "03-5803-1296",
+              "url": "https://www.city.bunkyo.lg.jp/b094/p002132/index.html"
+            },
+            "memo": "種目の相談専用の窓口は確認できていません。",
+            "cases": []
+          },
+          "sampleTimes": {
+            "weekday": [
+              [
+                "18:00",
+                "19:30"
+              ],
+              [
+                "19:30",
+                "21:00"
+              ]
+            ],
+            "weekend": [
+              [
+                "09:00",
+                "10:30"
+              ],
+              [
+                "10:30",
+                "12:00"
+              ],
+              [
+                "13:00",
+                "15:00"
+              ],
+              [
+                "15:00",
+                "17:00"
+              ],
+              [
+                "18:00",
+                "19:30"
+              ],
+              [
+                "19:30",
+                "21:00"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "gym",
+          "name": "体育館",
+          "sports": [
+            "バレーボール"
+          ],
+          "multiPurpose": false,
+          "consultation": {
+            "possible": true,
+            "contact": {
+              "department": "文京区教育委員会 学校施設開放の担当課（利用できる種目と備品は学校ごとに事前確認）",
+              "phone": "03-5803-1296",
+              "url": "https://www.city.bunkyo.lg.jp/b094/p002132/index.html"
+            },
+            "memo": "種目の相談専用の窓口は確認できていません。",
+            "cases": []
+          },
+          "sampleTimes": {
+            "weekday": [
+              [
+                "18:00",
+                "19:30"
+              ],
+              [
+                "19:30",
+                "21:00"
+              ]
+            ],
+            "weekend": [
+              [
+                "09:00",
+                "10:30"
+              ],
+              [
+                "10:30",
+                "12:00"
+              ],
+              [
+                "13:00",
+                "15:00"
+              ],
+              [
+                "15:00",
+                "17:00"
+              ],
+              [
+                "18:00",
+                "19:30"
+              ],
+              [
+                "19:30",
+                "21:00"
+              ]
+            ]
+          }
+        }
+      ],
+      "verified": false,
+      "updatedAt": "2026-12-04T12:00:00+09:00"
+    },
+    {
+      "id": "bunkyo-yanagicho-es",
+      "name": "文京区立柳町小学校 学校開放",
+      "ward": "文京区",
+      "category": "学校開放",
+      "address": "文京区小石川1-23-16",
+      "lat": null,
+      "lng": null,
+      "guideId": "bunkyo-school",
+      "reservationUrl": "https://www.shisetsu.city.bunkyo.lg.jp/",
+      "note": "バスケットボールは大人用ゴールがありません。",
+      "spaces": [
+        {
+          "id": "yard",
+          "name": "校庭",
+          "sports": [
+            "野球",
+            "サッカー"
+          ],
+          "multiPurpose": false,
+          "consultation": {
+            "possible": true,
+            "contact": {
+              "department": "文京区教育委員会 学校施設開放の担当課（利用できる種目と備品は学校ごとに事前確認）",
+              "phone": "03-5803-1296",
+              "url": "https://www.city.bunkyo.lg.jp/b094/p002132/index.html"
+            },
+            "memo": "種目の相談専用の窓口は確認できていません。",
+            "cases": []
+          },
+          "sampleTimes": {
+            "weekday": [
+              [
+                "18:00",
+                "19:30"
+              ],
+              [
+                "19:30",
+                "21:00"
+              ]
+            ],
+            "weekend": [
+              [
+                "09:00",
+                "10:30"
+              ],
+              [
+                "10:30",
+                "12:00"
+              ],
+              [
+                "13:00",
+                "15:00"
+              ],
+              [
+                "15:00",
+                "17:00"
+              ],
+              [
+                "18:00",
+                "19:30"
+              ],
+              [
+                "19:30",
+                "21:00"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "gym",
+          "name": "体育館",
+          "sports": [
+            "バレーボール",
+            "ビーチボールバレー",
+            "バドミントン",
+            "卓球",
+            "バスケットボール",
+            "体操",
+            "空手"
+          ],
+          "multiPurpose": false,
+          "consultation": {
+            "possible": true,
+            "contact": {
+              "department": "文京区教育委員会 学校施設開放の担当課（利用できる種目と備品は学校ごとに事前確認）",
+              "phone": "03-5803-1296",
+              "url": "https://www.city.bunkyo.lg.jp/b094/p002132/index.html"
+            },
+            "memo": "種目の相談専用の窓口は確認できていません。",
+            "cases": []
+          },
+          "sampleTimes": {
+            "weekday": [
+              [
+                "18:00",
+                "19:30"
+              ],
+              [
+                "19:30",
+                "21:00"
+              ]
+            ],
+            "weekend": [
+              [
+                "09:00",
+                "10:30"
+              ],
+              [
+                "10:30",
+                "12:00"
+              ],
+              [
+                "13:00",
+                "15:00"
+              ],
+              [
+                "15:00",
+                "17:00"
+              ],
+              [
+                "18:00",
+                "19:30"
+              ],
+              [
+                "19:30",
+                "21:00"
+              ]
+            ]
+          }
+        }
+      ],
+      "verified": false,
+      "updatedAt": "2026-12-04T12:00:00+09:00"
+    },
+    {
+      "id": "shinagawa-hosui-es",
+      "name": "品川区立芳水小学校 学校開放",
+      "ward": "品川区",
+      "category": "学校開放",
+      "address": "品川区大崎3-12-22",
+      "lat": null,
+      "lng": null,
+      "guideId": "shinagawa-school",
+      "reservationUrl": "https://www.cm9.eprs.jp/shinagawa/web/",
+      "note": null,
+      "spaces": [
+        {
+          "id": "gym",
+          "name": "体育館",
+          "sports": [
+            "バスケットボール",
+            "バレーボール",
+            "バドミントン",
+            "卓球",
+            "フットサル",
+            "バウンドテニス",
+            "体操",
+            "健康体操",
+            "ストレッチ",
+            "ダンス",
+            "剣道",
+            "柔道"
+          ],
+          "multiPurpose": false,
+          "consultation": {
+            "possible": true,
+            "contact": {
+              "department": "まず学校に相談（区の担当：スポーツ推進課 地域スポーツ推進係）",
+              "phone": "03-5742-6838",
+              "url": "https://www.city.shinagawa.tokyo.jp/shisetsu/kyoikushisetsukaiho/1003676/1003677.html"
+            },
+            "memo": "区のガイドブックでは、種目一覧にない種目は事前に学校へ相談するよう案内されています。無断の申請は承認取消の可能性があります。",
+            "cases": []
+          },
+          "sampleTimes": {
+            "weekday": [
+              [
+                "19:00",
+                "21:00"
+              ]
+            ],
+            "weekend": [
+              [
+                "09:00",
+                "12:00"
+              ],
+              [
+                "13:00",
+                "15:30"
+              ],
+              [
+                "15:45",
+                "18:15"
+              ],
+              [
+                "19:00",
+                "21:00"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "yard",
+          "name": "校庭",
+          "sports": [
+            "少年サッカー",
+            "テニス"
+          ],
+          "multiPurpose": false,
+          "consultation": {
+            "possible": true,
+            "contact": {
+              "department": "まず学校に相談（区の担当：スポーツ推進課 地域スポーツ推進係）",
+              "phone": "03-5742-6838",
+              "url": "https://www.city.shinagawa.tokyo.jp/shisetsu/kyoikushisetsukaiho/1003676/1003677.html"
+            },
+            "memo": "区のガイドブックでは、種目一覧にない種目は事前に学校へ相談するよう案内されています。無断の申請は承認取消の可能性があります。",
+            "cases": []
+          },
+          "sampleTimes": {
+            "weekday": [
+              [
+                "19:00",
+                "21:00"
+              ]
+            ],
+            "weekend": [
+              [
+                "09:00",
+                "12:00"
+              ],
+              [
+                "13:00",
+                "16:00"
+              ],
+              [
+                "19:00",
+                "21:00"
+              ]
+            ]
+          }
+        }
+      ],
+      "verified": false,
+      "updatedAt": "2026-12-04T12:00:00+09:00"
+    },
+    {
+      "id": "shinagawa-yamanaka-es",
+      "name": "品川区立山中小学校 学校開放",
+      "ward": "品川区",
+      "category": "学校開放",
+      "address": "品川区大井3-7-19",
+      "lat": null,
+      "lng": null,
+      "guideId": "shinagawa-school",
+      "reservationUrl": "https://www.cm9.eprs.jp/shinagawa/web/",
+      "note": null,
+      "spaces": [
+        {
+          "id": "gym",
+          "name": "体育館",
+          "sports": [
+            "バスケットボール",
+            "バレーボール",
+            "バドミントン",
+            "卓球",
+            "フットサル",
+            "バウンドテニス",
+            "体操",
+            "健康体操",
+            "ストレッチ"
+          ],
+          "multiPurpose": false,
+          "consultation": {
+            "possible": true,
+            "contact": {
+              "department": "まず学校に相談（区の担当：スポーツ推進課 地域スポーツ推進係）",
+              "phone": "03-5742-6838",
+              "url": "https://www.city.shinagawa.tokyo.jp/shisetsu/kyoikushisetsukaiho/1003676/1003677.html"
+            },
+            "memo": "区のガイドブックでは、種目一覧にない種目は事前に学校へ相談するよう案内されています。無断の申請は承認取消の可能性があります。",
+            "cases": []
+          },
+          "sampleTimes": {
+            "weekday": [
+              [
+                "19:00",
+                "21:00"
+              ]
+            ],
+            "weekend": [
+              [
+                "09:00",
+                "12:00"
+              ],
+              [
+                "13:00",
+                "15:30"
+              ],
+              [
+                "15:45",
+                "18:15"
+              ],
+              [
+                "19:00",
+                "21:00"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "yard",
+          "name": "校庭",
+          "sports": [
+            "サッカー",
+            "少年サッカー",
+            "テニス",
+            "少年野球"
+          ],
+          "multiPurpose": false,
+          "consultation": {
+            "possible": true,
+            "contact": {
+              "department": "まず学校に相談（区の担当：スポーツ推進課 地域スポーツ推進係）",
+              "phone": "03-5742-6838",
+              "url": "https://www.city.shinagawa.tokyo.jp/shisetsu/kyoikushisetsukaiho/1003676/1003677.html"
+            },
+            "memo": "区のガイドブックでは、種目一覧にない種目は事前に学校へ相談するよう案内されています。無断の申請は承認取消の可能性があります。",
+            "cases": []
+          },
+          "sampleTimes": {
+            "weekday": [
+              [
+                "17:30",
+                "19:00"
+              ],
+              [
+                "19:00",
+                "21:00"
+              ]
+            ],
+            "weekend": [
+              [
+                "08:00",
+                "13:00"
+              ],
+              [
+                "13:00",
+                "17:00"
+              ],
+              [
+                "18:00",
+                "21:00"
+              ]
+            ]
+          }
+        }
+      ],
+      "verified": false,
+      "updatedAt": "2026-12-04T12:00:00+09:00"
+    },
+    {
+      "id": "shinagawa-sogo-gym",
+      "name": "品川区立総合体育館",
+      "ward": "品川区",
+      "category": "公共施設",
+      "address": "品川区東五反田2-11-2",
+      "lat": 35.624446,
+      "lng": 139.728794,
+      "guideId": "shinagawa-gym",
+      "reservationUrl": "https://www.cm9.eprs.jp/shinagawa/web/",
+      "note": "競技場ではサッカー、フットサル、ハンドボールは利用できないと案内されています。",
+      "spaces": [
+        {
+          "id": "arena",
+          "name": "競技場",
+          "sports": [
+            "バスケットボール",
+            "バレーボール",
+            "ソフトバレー",
+            "バドミントン",
+            "クロスミントン",
+            "卓球",
+            "ドッジボール",
+            "ボッチャ",
+            "テニス",
+            "ソフトテニス",
+            "バウンドテニス",
+            "運動会"
+          ],
+          "multiPurpose": false,
+          "consultation": {
+            "possible": true,
+            "contact": {
+              "department": "利用する体育館の窓口（記載のない種目は問い合わせ）",
+              "phone": "03-3449-4400",
+              "url": "https://www.city.shinagawa.tokyo.jp/shisetsu/bunkasportsshisetsu/1008243/1008244.html"
+            },
+            "memo": null,
+            "cases": [
+              {
+                "otherPlace": true,
+                "place": "江東区のテニスコート",
+                "summary": "個人が理由を添えて区に問い合わせ、当初は不可だったピックルボールが利用可能という回答に変わったと本人が書いています（2025年、個人ブログ1件のみ）。",
+                "sourceUrl": "https://gabboya.webnode.jp/l/%E6%B1%9F%E6%9D%B1%E5%8C%BA%E3%81%AF%E3%83%94%E3%83%83%E3%82%AF%E3%83%AB%E3%83%9C%E3%83%BC%E3%83%ABok/"
+              }
+            ]
+          },
+          "sampleTimes": {
+            "weekday": [
+              [
+                "09:00",
+                "11:30"
+              ],
+              [
+                "12:00",
+                "14:30"
+              ],
+              [
+                "15:00",
+                "17:30"
+              ],
+              [
+                "18:00",
+                "21:30"
+              ]
+            ],
+            "weekend": [
+              [
+                "09:00",
+                "11:30"
+              ],
+              [
+                "12:00",
+                "14:30"
+              ],
+              [
+                "15:00",
+                "17:30"
+              ],
+              [
+                "18:00",
+                "21:30"
+              ]
+            ]
+          },
+          "excluded": [
+            "フットサル"
+          ]
+        }
+      ],
+      "verified": false,
+      "updatedAt": "2026-12-04T12:00:00+09:00"
+    },
+    {
+      "id": "shinagawa-togoshi-gym",
+      "name": "品川区立戸越体育館",
+      "ward": "品川区",
+      "category": "公共施設",
+      "address": "品川区豊町2-1-17",
+      "lat": 35.611031,
+      "lng": 139.720666,
+      "guideId": "shinagawa-gym",
+      "reservationUrl": "https://www.cm9.eprs.jp/shinagawa/web/",
+      "note": "競技場ではサッカー、フットサル、ハンドボールは利用できないと案内されています。",
+      "spaces": [
+        {
+          "id": "arena",
+          "name": "競技場",
+          "sports": [
+            "バスケットボール",
+            "バレーボール",
+            "ソフトバレー",
+            "バドミントン",
+            "クロスミントン",
+            "卓球",
+            "ドッジボール",
+            "ボッチャ",
+            "テニス",
+            "ソフトテニス",
+            "バウンドテニス",
+            "運動会"
+          ],
+          "multiPurpose": false,
+          "consultation": {
+            "possible": true,
+            "contact": {
+              "department": "利用する体育館の窓口（記載のない種目は問い合わせ）",
+              "phone": "03-3781-6600",
+              "url": "https://www.city.shinagawa.tokyo.jp/shisetsu/bunkasportsshisetsu/1008243/1008244.html"
+            },
+            "memo": null,
+            "cases": [
+              {
+                "otherPlace": true,
+                "place": "江東区のテニスコート",
+                "summary": "個人が理由を添えて区に問い合わせ、当初は不可だったピックルボールが利用可能という回答に変わったと本人が書いています（2025年、個人ブログ1件のみ）。",
+                "sourceUrl": "https://gabboya.webnode.jp/l/%E6%B1%9F%E6%9D%B1%E5%8C%BA%E3%81%AF%E3%83%94%E3%83%83%E3%82%AF%E3%83%AB%E3%83%9C%E3%83%BC%E3%83%ABok/"
+              }
+            ]
+          },
+          "sampleTimes": {
+            "weekday": [
+              [
+                "09:00",
+                "11:30"
+              ],
+              [
+                "12:00",
+                "14:30"
+              ],
+              [
+                "15:00",
+                "17:30"
+              ],
+              [
+                "18:00",
+                "21:30"
+              ]
+            ],
+            "weekend": [
+              [
+                "09:00",
+                "11:30"
+              ],
+              [
+                "12:00",
+                "14:30"
+              ],
+              [
+                "15:00",
+                "17:30"
+              ],
+              [
+                "18:00",
+                "21:30"
+              ]
+            ]
+          },
+          "excluded": [
+            "フットサル"
+          ]
+        }
+      ],
+      "verified": false,
+      "updatedAt": "2026-12-04T12:00:00+09:00"
+    },
+    {
+      "id": "shinagawa-chuo-park",
+      "name": "しながわ中央公園 多目的広場",
+      "ward": "品川区",
+      "category": "公共施設",
+      "address": "品川区西品川1-27・28",
+      "lat": null,
+      "lng": null,
+      "guideId": "shinagawa-park",
+      "reservationUrl": "https://www.cm9.eprs.jp/shinagawa/web/",
+      "note": null,
+      "spaces": [
+        {
+          "id": "plaza",
+          "name": "多目的広場",
+          "sports": [
+            "陸上競技",
+            "ミニサッカー",
+            "フットサル",
+            "キャッチボール",
+            "グラウンド・ゴルフ",
+            "ドッジボール",
+            "スリーオンスリー",
+            "地域行事",
+            "防災訓練"
+          ],
+          "multiPurpose": true,
+          "consultation": {
+            "possible": true,
+            "contact": {
+              "department": "品川区 スポーツ推進課（施設・設備は公園課 03-5742-6789）",
+              "phone": "03-5742-6838",
+              "url": "https://www.city.shinagawa.tokyo.jp/shisetsu/bunkasportsshisetsu/1008243/1008255/1008256.html"
+            },
+            "memo": "公式の利用種目に「その他管理上支障がないと認められるもの」があります。",
+            "cases": [
+              {
+                "otherPlace": true,
+                "place": "台東区 小島公園",
+                "summary": "住民の陳情（2019年提出、2020年趣旨採択）の後、公園の改装でネット付きのスポーツコーナーができ、ボール遊びが認められたと報じられています（2025年、区議団サイト。団体競技の解禁ではありません）。",
+                "sourceUrl": "https://jcp-taitokugidan.jp/2025/08/post-1520/"
+              }
+            ]
+          },
+          "sampleTimes": {
+            "weekday": [
+              [
+                "08:30",
+                "12:30"
+              ],
+              [
+                "12:30",
+                "16:00"
+              ],
+              [
+                "16:00",
+                "19:00"
+              ],
+              [
+                "19:00",
+                "21:00"
+              ]
+            ],
+            "weekend": [
+              [
+                "08:30",
+                "12:30"
+              ],
+              [
+                "12:30",
+                "16:00"
+              ],
+              [
+                "16:00",
+                "19:00"
+              ],
+              [
+                "19:00",
+                "21:00"
+              ]
+            ]
+          }
+        }
+      ],
+      "verified": false,
+      "updatedAt": "2026-12-04T12:00:00+09:00"
+    }
+  ]
+}

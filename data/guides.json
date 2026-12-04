@@ -1,0 +1,223 @@
+{
+  "updatedAt": "2026-12-04T12:00:00+09:00",
+  "items": [
+    {
+      "id": "minato-sports",
+      "ward": "港区",
+      "title": "港区スポーツセンターの団体登録",
+      "conditions": [
+        "在住・在勤・在学団体は10人以上",
+        "在住団体と在勤団体は全員16歳以上",
+        "少年団体は区内在住の小中学生10人以上で、代表者は区内在住の成人",
+        "有効期限は3年（少年団体は毎年度更新）"
+      ],
+      "residency": "在住団体は全員が港区在住。在勤団体は全員が区内事業所の勤務者、または在住・在勤者。在学団体は区内在学・在住・在勤者（代表者は成人）。在学団体は抽選に申し込めません。",
+      "documents": [
+        "利用者登録申請書",
+        "団体名簿",
+        "全員分の確認書類（在住：運転免許証・マイナンバーカード・住民票など／在勤：社員証・在勤証明書など。名刺のみは不可／在学：学生証など）"
+      ],
+      "steps": [
+        "代表者が窓口（港区スポーツセンターなど）で団体登録する（申請方法は公式ページ間で説明が異なるため事前に確認）",
+        "施設予約システムで抽選に申し込むか、空きを予約する",
+        "利用当日に窓口で支払う"
+      ],
+      "fee": "1枠2時間：アリーナ半面8,700円、サブアリーナ10,200円。抽選申込は利用月の3か月前の5〜20日、空き予約は利用日の2か月前から5日前まで。",
+      "contact": "港区スポーツセンター 03-3452-4151／生涯学習スポーツ振興課スポーツ振興係 03-3578-2750",
+      "applyUrl": "https://www.city.minato.tokyo.jp/sports/riyoutouroku.html",
+      "sourceUrls": [
+        "https://www.city.minato.tokyo.jp/sports/riyoutouroku.html",
+        "https://minatoku-sports.com/group/",
+        "https://www.city.minato.tokyo.jp/documents/27116/20260326154625.pdf"
+      ],
+      "verified": false,
+      "updatedAt": "2026-12-04T12:00:00+09:00"
+    },
+    {
+      "id": "minato-school",
+      "ward": "港区",
+      "title": "港区の学校開放の団体登録",
+      "conditions": [
+        "10人以上、全員3歳以上",
+        "規約と活動計画がある",
+        "営利・政治・宗教活動は不可",
+        "届出団体と一般団体の2区分。有効期限は3年"
+      ],
+      "residency": "代表者は区内在住。届出団体は構成員の70%以上が区内在住（学生のみ、一企業の関係者のみは不可）。一般団体は50%以上が区内在住・在勤・在学。",
+      "documents": [
+        "登録申請書",
+        "団体規約",
+        "会員名簿（全員の氏名・住所）",
+        "本人確認書類と届出書",
+        "同意書、誓約書",
+        "110円切手を貼った返送用封筒"
+      ],
+      "steps": [
+        "施設予約システムで電子申請する",
+        "書類を生涯学習スポーツ振興課へ郵送または持参する（〒105-8511 港区芝公園1-5-25 区役所7階）",
+        "審査を待つ（2週間程度または1か月程度と、公式資料で案内が異なる）",
+        "抽選（一部の届出団体）または空き予約で申し込む"
+      ],
+      "fee": "一般団体の1枠の料金例：体育館1,700円、校庭1,000円（照明料は未確認）。届出団体は使用料免除。",
+      "contact": "生涯学習スポーツ振興課スポーツ振興係（登録：03-3578-2750／開放の使用：03-3578-2747）",
+      "applyUrl": "https://www.city.minato.tokyo.jp/sports/jizentodokededantait.html",
+      "sourceUrls": [
+        "https://www.city.minato.tokyo.jp/sports/jizentodokededantait.html",
+        "https://www.city.minato.tokyo.jp/sports/ippankaihou.html",
+        "https://www.city.minato.tokyo.jp/documents/27963/20260326115740.pdf"
+      ],
+      "verified": false,
+      "updatedAt": "2026-12-04T12:00:00+09:00"
+    },
+    {
+      "id": "sotobori",
+      "ward": "千代田区",
+      "title": "外濠公園総合グラウンドの利用登録",
+      "conditions": [
+        "大人は個人登録（有効3年）",
+        "団体登録は、千代田区・新宿区の野球連盟に加盟する少年野球チームのみ"
+      ],
+      "residency": "個人登録は千代田区・新宿区に在住・在勤・在学の人。中学生以下は同居家族が代理で登録できます。",
+      "documents": [
+        "本人確認書類（運転免許証、マイナンバーカードなど）",
+        "在勤・在学の場合は勤務先・学校の所在地が分かる書類"
+      ],
+      "steps": [
+        "予約サイトで仮登録する",
+        "九段生涯学習館の窓口で本登録する（郵送不可）",
+        "抽選（利用2か月前の10〜20日）または空き予約で申し込む"
+      ],
+      "fee": "競技場は平日1時間2,200円、土日祝2,700円（照明は1,500円加算）。当日現地払い。",
+      "contact": "九段生涯学習館 03-3234-2841／千代田区 生涯学習・スポーツ課 03-5211-3627",
+      "applyUrl": "https://www.city.chiyoda.lg.jp/koho/bunka/sports/shisetsu/sotoborikoen-sogoground.html",
+      "sourceUrls": [
+        "https://www.city.chiyoda.lg.jp/koho/bunka/sports/shisetsu/sotoborikoen-sogoground.html",
+        "https://www.city.chiyoda.lg.jp/shisetsu/bunka/sotobori-ground.html"
+      ],
+      "verified": false,
+      "updatedAt": "2026-12-04T12:00:00+09:00"
+    },
+    {
+      "id": "bunkyo-school",
+      "ward": "文京区",
+      "title": "文京区の学校開放の利用者・団体登録",
+      "conditions": [
+        "非営利の団体",
+        "最低人数は未確認（受付窓口に確認）",
+        "利用登録は無料、有効2年"
+      ],
+      "residency": "構成員の過半数が区内在住・在勤・在学。",
+      "documents": [
+        "利用登録申請書",
+        "本人確認書類（種類は窓口に確認）",
+        "口座振替依頼書（口座引き落としを希望する場合）",
+        "学校利用の団体登録に必要な書類は受付窓口に確認"
+      ],
+      "steps": [
+        "学校ごとの受付窓口（礫川小：江戸川橋体育館 03-3945-4008／柳町小：総合体育館 03-3814-4271）を確認する",
+        "代表者本人が書類を提出し、利用登録証と利用者カードを受け取る",
+        "「文の京」施設予約ねっとで、使用月の前月に抽選または先着で申し込む"
+      ],
+      "fee": "小学校の1枠の料金例：屋内運動場300〜780円、校庭240〜450円。",
+      "contact": "文京区教育委員会の学校施設開放担当 03-5803-1296",
+      "applyUrl": "https://www.city.bunkyo.lg.jp/b094/p002132/index.html",
+      "sourceUrls": [
+        "https://www.city.bunkyo.lg.jp/b094/p002132/index.html",
+        "https://www.city.bunkyo.lg.jp/documents/6498/20260316.pdf",
+        "https://www.city.bunkyo.lg.jp/documents/23/ryoukinnhyou.pdf"
+      ],
+      "verified": false,
+      "updatedAt": "2026-12-04T12:00:00+09:00"
+    },
+    {
+      "id": "shinagawa-school",
+      "ward": "品川区",
+      "title": "品川区の学校施設利用団体の登録",
+      "conditions": [
+        "5名以上",
+        "代表者は18歳以上",
+        "重複登録は不可"
+      ],
+      "residency": "代表者は区内在住・在勤・在学で、メンバーの半数以上も区内在住・在勤・在学。",
+      "documents": [
+        "申請書",
+        "代表者の身分証（原本）",
+        "半数以上のメンバーの生年月日・住所と在住・在勤・在学が分かる身分証（名刺は不可）"
+      ],
+      "steps": [
+        "スポーツ推進課の窓口（原則即日）または電子申請（約5営業日）で登録する",
+        "施設予約システムで、前月20日から使用日7日前までの空きを先着で予約する",
+        "使用日7日前までに支払う"
+      ],
+      "fee": "料金例：体育館1,600円、校庭800円（夜間の校庭は照明400円を加算）。",
+      "contact": "品川区 スポーツ推進課 地域スポーツ推進係 03-5742-6838",
+      "applyUrl": "https://www.city.shinagawa.tokyo.jp/shisetsu/kyoikushisetsukaiho/1003676/1003682.html",
+      "sourceUrls": [
+        "https://www.city.shinagawa.tokyo.jp/shisetsu/kyoikushisetsukaiho/1003676/1003682.html",
+        "https://www.city.shinagawa.tokyo.jp/shisetsu/kyoikushisetsukaiho/1003676/1003677.html"
+      ],
+      "verified": false,
+      "updatedAt": "2026-12-04T12:00:00+09:00"
+    },
+    {
+      "id": "shinagawa-gym",
+      "ward": "品川区",
+      "title": "品川区立体育館の団体登録",
+      "conditions": [
+        "5名以上",
+        "代表者は18歳以上",
+        "有効2年",
+        "区外団体の登録区分もある（空き予約のみ）"
+      ],
+      "residency": "区内団体は、代表者が区内在住・在勤・在学で、半数以上も同様。",
+      "documents": [
+        "申請書",
+        "代表者の身分証（原本）",
+        "区内団体は半数以上のメンバーの確認書類"
+      ],
+      "steps": [
+        "代表者が体育館などの窓口（即日）または電子申請（3〜5日）で登録する",
+        "施設予約システムで抽選（利用月の4か月前）または空き予約（2か月前から）を申し込む"
+      ],
+      "fee": "総合体育館の競技場全面（平日）は1枠14,800〜25,000円、戸越体育館は7,800〜13,200円。",
+      "contact": "品川区 スポーツ推進課 03-5742-6838",
+      "applyUrl": "https://www.city.shinagawa.tokyo.jp/shisetsu/bunkasportsshisetsu/1008243/1008246.html",
+      "sourceUrls": [
+        "https://www.city.shinagawa.tokyo.jp/shisetsu/bunkasportsshisetsu/1008243/1008246.html",
+        "https://www.city.shinagawa.tokyo.jp/shisetsu/bunkasportsshisetsu/1008243/1008244.html"
+      ],
+      "verified": false,
+      "updatedAt": "2026-12-04T12:00:00+09:00"
+    },
+    {
+      "id": "shinagawa-park",
+      "ward": "品川区",
+      "title": "品川区の公園運動施設の団体登録（多目的広場）",
+      "conditions": [
+        "多目的広場の利用団体は6名以上",
+        "代表者は18歳以上、ほかは小学生以上",
+        "有効2年"
+      ],
+      "residency": "区内団体は、代表者が区内在住・在勤・在学で、半数以上も同様。",
+      "documents": [
+        "申請書",
+        "代表者の身分証（原本）",
+        "区内団体は半数以上のメンバーの確認書類",
+        "郵送で受け取る場合は封筒と切手"
+      ],
+      "steps": [
+        "電子申請、またはスポーツ推進課・総合体育館・戸越体育館の窓口で登録する",
+        "審査を待つ（目安は資料により10〜14日程度または約3週間）",
+        "施設予約システムで抽選または空き予約を申し込む"
+      ],
+      "fee": "区内団体の1枠は5,200〜10,400円（照明は1時間3,500円）。",
+      "contact": "品川区 スポーツ推進課 03-5742-6838",
+      "applyUrl": "https://www.city.shinagawa.tokyo.jp/shisetsu/kyoikushisetsukaiho/1003685/1008245.html",
+      "sourceUrls": [
+        "https://www.city.shinagawa.tokyo.jp/shisetsu/kyoikushisetsukaiho/1003685/1008245.html"
+      ],
+      "verified": false,
+      "updatedAt": "2026-12-04T12:00:00+09:00"
+    }
+  ]
+}
