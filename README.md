@@ -67,7 +67,7 @@ python3 scripts/make_sample_availability.py
 
 ### 実データ（外濠公園総合グラウンド）
 
-`data/availability-real.json` は、2026年12月4日に[予約システム](https://yoyaku-sotobori.jp/)の画面を読み取った控えです（12月4日〜28日分）。自動更新はしません。
+`data/availability-real.json` は、2026年12月5日に[予約システム](https://yoyaku-sotobori.jp/)の画面を読み取った控えです（12月5日〜28日分）。自動更新はしません。
 
 - 日別の画面で確認したのは「一部空き」の日だけです。カレンダーが「空き無し」の日は、全時間帯を「満」にしています。
 - 更新するときは、`facilities` の `fetchedAt`（取得日時）、`from`、`to` と `slots` を書き換えます。
